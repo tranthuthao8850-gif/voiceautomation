@@ -1,0 +1,6 @@
+{
+  "name": "Bảng Nói",
+  "description": "Ứng dụng bảng nút bấm tự động đọc văn bản thành giọng nói cài đặt sẵn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
